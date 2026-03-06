@@ -1,0 +1,11 @@
+[00:00:01.367] Server  LOG     
+[00:00:01.367] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.367] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.367] Server  LOG       	- include was updated to add 'dist/types/**/*.ts'
+[00:00:01.367] Server  LOG       	- include was updated to add 'dist/dev/types/**/*.ts'
+[00:00:01.367] Server  LOG     
+[00:00:01.442] Server  LOG     ✓ Ready in 1230ms
+[00:00:13.390] Server  LOG     ○ Compiling / ...
+[00:00:13.785] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:17.788] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior

@@ -1,0 +1,31 @@
+{
+  "app": {
+    "[project]/app/contact/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ],
+    "[project]/app/experience/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ],
+    "[project]/app/profile/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ],
+    "[project]/app/projects/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ],
+    "[project]/app/research/page": [
+      "static/media/f112ed7f0b91582f-s.p.12569d31.woff2",
+      "static/media/feb57b2dc8f29018-s.p.2539f70a.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
